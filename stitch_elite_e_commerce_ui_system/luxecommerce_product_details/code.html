@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LuxeCommerce | Premium Product Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#dbe1ff",
+                        "on-surface-variant": "#434655",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "tertiary": "#006242",
+                        "on-secondary-container": "#5c647a",
+                        "secondary-fixed": "#dae2fd",
+                        "surface-container-high": "#e2e8f8",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2a313d",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-background": "#151c27",
+                        "on-primary-container": "#eeefff",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "surface-container-highest": "#dce2f3",
+                        "outline-variant": "#c3c6d7",
+                        "inverse-primary": "#b4c5ff",
+                        "outline": "#737686",
+                        "on-tertiary-container": "#bdffdb",
+                        "primary": "#004ac6",
+                        "on-error-container": "#93000a",
+                        "background": "#f9f9ff",
+                        "surface-tint": "#0053db",
+                        "on-secondary-fixed": "#131b2e",
+                        "tertiary-container": "#007d55",
+                        "surface-bright": "#f9f9ff",
+                        "primary-container": "#2563eb",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-variant": "#dce2f3",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-primary-fixed": "#00174b",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#e7eefe",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#151c27",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#565e74",
+                        "tertiary-fixed": "#6ffbbe",
+                        "on-tertiary-fixed": "#002113",
+                        "secondary-container": "#dae2fd",
+                        "surface": "#f9f9ff",
+                        "surface-dim": "#d3daea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "sm": "12px",
+                        "lg": "40px",
+                        "xl": "64px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .image-zoom-container:hover img {
+            transform: scale(1.1);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        .animate-bar {
+            animation: grow 1s ease-out forwards;
+        }
+        @keyframes grow {
+            from { width: 0; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary/20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm h-20">
+<div class="flex items-center justify-between px-gutter max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-lg">
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">LuxeCommerce</span>
+<div class="hidden md:flex gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Designers</a>
+<a class="font-body-md text-body-md text-primary font-semibold border-b-2 border-primary pb-1" href="#">Clothing</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sale</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-all active:scale-95 relative">
+<span class="material-symbols-outlined text-on-surface-variant">shopping_cart</span>
+<span class="absolute top-1 right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-xl">
+<div class="max-w-container-max mx-auto px-gutter">
+<!-- Breadcrumbs -->
+<nav class="flex items-center gap-xs mb-lg overflow-x-auto whitespace-nowrap custom-scrollbar pb-2">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined text-label-sm text-outline">chevron_right</span>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#">Clothing</a>
+<span class="material-symbols-outlined text-label-sm text-outline">chevron_right</span>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#">Outerwear</a>
+<span class="material-symbols-outlined text-label-sm text-outline">chevron_right</span>
+<span class="text-label-md font-label-md text-on-surface font-semibold">Signature Cashmere Overcoat</span>
+</nav>
+<!-- Main Product Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Image Gallery -->
+<div class="lg:col-span-7 flex flex-col md:flex-row gap-md">
+<!-- Thumbnails -->
+<div class="order-2 md:order-1 flex md:flex-col gap-sm overflow-x-auto md:overflow-y-auto max-h-[600px] custom-scrollbar">
+<button class="flex-shrink-0 w-20 h-24 rounded-lg border-2 border-primary overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A detailed view of a luxury cashmere overcoat in charcoal grey, hanging against a minimalist white studio background. The lighting is soft and directional, highlighting the fine weave and premium texture of the fabric. The overall mood is sophisticated and quiet luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Uvqj1g-3tD7OxUkdcQOcqX3jU6ue8ONSYs0N7e8ysSt7Iobce9KwaDakkjKFZ9z_NrRSV4_dFj_PSPQ6XaRNizdd5xzYIEjKmGZaR4GZKgZ7NBAWxwUiJB1a80ZHg_30iDRYdbtGlsKNyTWu0XKCAMlFyFwHG2q0CXQ_SeFQddgq5QurGbEOpJJ5LJuKioSoRIPNnNFRASt9XRhX4TZU3cgVABa5h_mZ7hDIGkNSgmLI-NRZm27S"/>
+</button>
+<button class="flex-shrink-0 w-20 h-24 rounded-lg border border-outline-variant overflow-hidden hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Close-up detail of the horn buttons and hand-stitched lapel of a charcoal grey cashmere overcoat. The shallow depth of field emphasizes the craftsmanship and high-quality materials. Natural daylight fills the frame for a clean, minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIbPvHPJf2qW0qXGbebKmEe1cKs1CnYaazNr_oi3JmRU9TAj26scSRl6bP2XrIWE97NFJw8LgL4u6-dv_Z-VE7wUy6l4l3e1VobjkoqWuJFTcKchT1ASCH-UcL1Nltnnyx93wEyhkhI8Lb48RvdKE5i4G4IGprsuIwz2pUJytU_tBXkhBTgNuTcwkdhRGfVaSuPCcGyqKsQ3LTW4wxqiBD8vcDQnQeVK6DVgFpVjih8-Ciht0dWMP9"/>
+</button>
+<button class="flex-shrink-0 w-20 h-24 rounded-lg border border-outline-variant overflow-hidden hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Rear view of a charcoal cashmere overcoat showcasing the clean lines and tailored silhouette. A model stands in a bright, modern architectural space with soft shadows and high-key lighting, emphasizing the garment's elegant drape." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpY1mQdphIw7QSTKQvQpP4hCOVOQim5WQxZ3eRfw6wn1scX02NKwjzs6InqyovV-lg6Ihy3xZGN-By5wiIt-bYKIqXWhEe-rmsDNjHsQbpx_dABDMHUea7IgUby4oARhpfRAnn7yGr0EUtnizvcuEPUdnlUCqV8Bn92ofdUOs7iNec56TnLcMUSFyRhd-wcfV6EetNCeMTPQrK-D2VH3YqF0oiyAE95hwlmeWVmmlIysKa8EbhzZ_X"/>
+</button>
+<button class="flex-shrink-0 w-20 h-24 rounded-lg border border-outline-variant overflow-hidden hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Detail of the interior lining of a luxury overcoat, featuring silk-blend fabric and a discreet brand label. The lighting is warm and inviting, showcasing the hidden details of premium Italian tailoring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNXloXP1uPwro0aHK6e68r03_UaqI6eUm47cT3r3K04w0wnIODfxZ9FGuYtm4ivAuX9dk0ePUvmzR1EPFG0v9XsPnadzbaXN0wCk08Rq_KfcNgVqrXWYTOIxwH5fbZ5FDjI0MsHfX5TLPuSs8IdYghHgOKuvX9FBcqWDxEfxEivOIVrHOnQOgip-ePqKf2un7Ardp6u9chOT3y7K3NdcM-AYqxnQtW5cqsqCkY0rzCT1e3z8tyefRU"/>
+</button>
+</div>
+<!-- Main Display -->
+<div class="order-1 md:order-2 flex-grow relative aspect-[4/5] rounded-xl overflow-hidden bg-surface-container image-zoom-container group">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-in-out cursor-zoom-in" data-alt="A full-length shot of a man wearing a perfectly tailored charcoal grey cashmere overcoat, standing in a minimalist concrete gallery with soft, diffused sunlight. The image has a high-fashion aesthetic with clean lines, professional studio lighting, and a palette of neutral greys and whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6in7J0wWoYgLxtIkwlbzk6n227OQ33NO85DLlKTkhl9E89hcZhb6a19pwuESbvzApmfOf6lBl0RlqOrafFmXP8PtbXiQOTH-LhXXzXV13_8tMXIdw_LocjC0ATeV5A7jwTqJM3M01SFrLB0ehpPrqNdHXfhcLDz2ejkEKXNG_tz1TeUvdDxI4UPyU6475gAM1bGDYKNy82CJ_mUl9t_2PrYusPhhVbQRSeHokNFTFzrlNqj4ihm0Q"/>
+<button class="absolute top-4 right-4 bg-white/80 backdrop-blur-md p-2 rounded-full shadow-sm hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-on-surface">favorite</span>
+</button>
+</div>
+</div>
+<!-- Product Info -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<div class="flex flex-col gap-xs">
+<span class="text-label-md font-label-md text-primary tracking-widest uppercase">The Heritage Collection</span>
+<h1 class="text-headline-lg font-headline-lg text-on-surface">Signature Cashmere Overcoat</h1>
+<div class="flex items-center gap-sm mt-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+<span class="text-body-md font-body-md text-on-surface-variant">(128 Reviews)</span>
+</div>
+</div>
+<div class="flex items-baseline gap-md">
+<span class="text-display font-display text-on-surface">$1,250.00</span>
+<span class="text-headline-sm font-headline-sm text-outline line-through">$1,800.00</span>
+<span class="bg-tertiary-container text-on-tertiary-fixed-variant px-2 py-1 rounded-md text-label-sm font-label-sm">Save 30%</span>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">
+                        Exquisitely crafted from pure Mongolian cashmere, our Signature Overcoat offers unparalleled warmth and a timeless silhouette. Designed for the modern professional who demands both comfort and distinction.
+                    </p>
+<!-- Color Selection -->
+<div class="flex flex-col gap-sm">
+<span class="text-label-md font-label-md text-on-surface">Color: <span class="text-on-surface-variant font-normal">Charcoal Grey</span></span>
+<div class="flex gap-sm">
+<button class="w-8 h-8 rounded-full bg-[#333] ring-2 ring-offset-2 ring-primary"></button>
+<button class="w-8 h-8 rounded-full bg-[#1a1a1a] ring-1 ring-outline-variant"></button>
+<button class="w-8 h-8 rounded-full bg-[#4a3728] ring-1 ring-outline-variant"></button>
+<button class="w-8 h-8 rounded-full bg-[#e5e7eb] ring-1 ring-outline-variant"></button>
+</div>
+</div>
+<!-- Size Selection -->
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface">Select Size</span>
+<button class="text-label-md font-label-md text-primary hover:underline">Size Guide</button>
+</div>
+<div class="grid grid-cols-5 gap-sm">
+<button class="h-12 border border-outline-variant rounded-lg flex items-center justify-center hover:border-primary transition-colors text-label-md font-label-md">XS</button>
+<button class="h-12 border border-outline-variant rounded-lg flex items-center justify-center hover:border-primary transition-colors text-label-md font-label-md">S</button>
+<button class="h-12 border-2 border-primary bg-primary/5 rounded-lg flex items-center justify-center text-label-md font-label-md">M</button>
+<button class="h-12 border border-outline-variant rounded-lg flex items-center justify-center hover:border-primary transition-colors text-label-md font-label-md">L</button>
+<button class="h-12 border border-outline-variant rounded-lg flex items-center justify-center hover:border-primary transition-colors text-label-md font-label-md">XL</button>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-md pt-4">
+<button class="h-14 bg-primary text-white rounded-xl font-headline-sm flex items-center justify-center gap-sm hover:bg-primary-container transition-all active:scale-95 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">shopping_bag</span>
+                            Add to Cart
+                        </button>
+<button class="h-14 bg-on-surface text-surface rounded-xl font-headline-sm hover:opacity-90 transition-all active:scale-95">
+                            Buy Now
+                        </button>
+</div>
+<!-- Perks -->
+<div class="grid grid-cols-2 gap-md pt-lg border-t border-outline-variant">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Free Express Shipping</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">history</span>
+<span class="text-label-md font-label-md text-on-surface-variant">30-Day Returns</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabbed Content Section -->
+<section class="mt-xl border-t border-outline-variant pt-xl">
+<div class="flex border-b border-outline-variant gap-lg mb-lg">
+<button class="tab-btn pb-4 text-headline-sm font-headline-sm text-primary border-b-2 border-primary" onclick="switchTab(event, 'specs')">Specifications</button>
+<button class="tab-btn pb-4 text-headline-sm font-headline-sm text-outline hover:text-on-surface transition-colors" onclick="switchTab(event, 'reviews')">Reviews</button>
+<button class="tab-btn pb-4 text-headline-sm font-headline-sm text-outline hover:text-on-surface transition-colors" onclick="switchTab(event, 'shipping')">Shipping &amp; Returns</button>
+</div>
+<div class="tab-content block" id="specs">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<div class="flex flex-col gap-md">
+<h3 class="text-headline-md font-headline-md">The Details</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">Crafted with precision in Tuscany, this overcoat represents the pinnacle of luxury outerwear. The double-faced cashmere construction provides warmth without bulk, making it an essential piece for transitioning seasons.</p>
+<ul class="flex flex-col gap-sm">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span class="text-body-md font-body-md">100% Sustainable Mongolian Cashmere</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span class="text-body-md font-body-md">Hand-finished seams and lapels</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span class="text-body-md font-body-md">Genuine buffalo horn buttons</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface-container-low p-lg rounded-2xl">
+<h3 class="text-headline-sm font-headline-sm mb-md">Care Instructions</h3>
+<div class="space-y-4">
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-primary">dry_cleaning</span>
+<div>
+<p class="font-semibold">Dry Clean Only</p>
+<p class="text-label-md font-label-md text-on-surface-variant">Professional delicate dry clean recommended for longevity.</p>
+</div>
+</div>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-primary">iron</span>
+<div>
+<p class="font-semibold">Low Heat Steam</p>
+<p class="text-label-md font-label-md text-on-surface-variant">Use a cool iron or garment steamer to remove minor wrinkles.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="tab-content hidden" id="reviews">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-xl">
+<!-- Rating Summary -->
+<div class="lg:col-span-1">
+<div class="flex flex-col gap-sm">
+<span class="text-display font-display">4.8</span>
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Based on 128 verified buyers</span>
+</div>
+<div class="mt-lg space-y-3">
+<!-- 5 Star -->
+<div class="flex items-center gap-md">
+<span class="text-label-sm font-label-sm w-4">5</span>
+<div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary animate-bar" style="width: 85%"></div>
+</div>
+<span class="text-label-sm font-label-sm w-8">85%</span>
+</div>
+<!-- 4 Star -->
+<div class="flex items-center gap-md">
+<span class="text-label-sm font-label-sm w-4">4</span>
+<div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary animate-bar" style="width: 10%"></div>
+</div>
+<span class="text-label-sm font-label-sm w-8">10%</span>
+</div>
+<!-- 3 Star -->
+<div class="flex items-center gap-md">
+<span class="text-label-sm font-label-sm w-4">3</span>
+<div class="flex-grow h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary animate-bar" style="width: 3%"></div>
+</div>
+<span class="text-label-sm font-label-sm w-8">3%</span>
+</div>
+</div>
+</div>
+<!-- Individual Reviews -->
+<div class="lg:col-span-2 space-y-lg">
+<div class="p-lg bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30">
+<div class="flex justify-between items-start mb-md">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center font-bold text-primary">JD</div>
+<div>
+<p class="font-bold">Julian D.</p>
+<p class="text-label-sm font-label-sm text-outline">Verified Buyer • 2 days ago</p>
+</div>
+</div>
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<h4 class="font-semibold mb-sm">Exceptional Quality</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">The drape and softness of this cashmere are incredible. It fits true to size and looks even better in person than in the photos. Worth every penny.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="tab-content hidden" id="shipping">
+<div class="max-w-3xl space-y-lg">
+<div class="flex gap-lg">
+<div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">delivery_dining</span>
+</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm mb-xs">Express Worldwide Shipping</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Orders are processed within 24 hours. Domestic express shipping takes 1-3 business days. International shipping takes 3-7 business days via DHL Express.</p>
+</div>
+</div>
+<div class="flex gap-lg">
+<div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">replay</span>
+</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm mb-xs">Complimentary Returns</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Not the perfect fit? No problem. We offer free returns within 30 days of purchase. Use the prepaid label included in your package.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Products Carousel -->
+<section class="mt-xl pt-xl border-t border-outline-variant">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="text-headline-lg font-headline-lg">Complete The Look</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Curated pieces that pair perfectly with this coat.</p>
+</div>
+<div class="flex gap-sm">
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-md overflow-x-auto pb-gutter custom-scrollbar">
+<!-- Product Card 1 -->
+<div class="flex-shrink-0 w-64 md:w-72 group">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low mb-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Model wearing a slim-fit navy merino wool turtleneck sweater, standing in a bright studio environment. The aesthetic is clean and modern, focusing on the quality and texture of the knitwear." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA1K3OGEX6HjxLCPQpu6RJzDjVXr1UvemJ4uERW38JsBiAxts50GInZLz5iRQvIDCjuH7AckQ_K_J7bjGowh47LN1CbWjnuBundpDq9d_XipSd5VHBypLpdjcNcFp-LAD0AFsx200Ihjgh2bkNIh5lD6RZ3xogiyD7vstf4QWiWgRdW_nvxaY32vaWSamJjGqe13jFdDFAjgYnvDLMmyADRzzWjM9wGk_azqYGVLLDACDz_IP7sHZ_"/>
+<button class="absolute bottom-4 right-4 bg-white shadow-md p-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined text-on-surface">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface">Merino Wool Turtleneck</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">$245.00</p>
+</div>
+<!-- Product Card 2 -->
+<div class="flex-shrink-0 w-64 md:w-72 group">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low mb-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A pair of premium dark wash Japanese selvedge denim jeans displayed on a minimalist white pedestal. High-contrast lighting highlights the texture of the raw denim and the precision of the stitching." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjss7uSx-L4ZDQ02ib5YLEyzt8-OexjBxZUjMc87cggAdoJlNYtNFbHiYMQU8Orpolw0RLdIqB8pIEHvw-SuUXJ4dqbCy12-AP2Ur7F_FLrsYyNPuQaBoVvGwEpxq38iQD3hSjy8qbeT9hR7WvijjZ9A9S3VJuN7OVVk1wv5WiXsNxusoELNmTsDsjr7ZvYspIu4-ml3gPNcHd288WaAF91DJ2eVnGqjWZPNRT6e468A3EgL4EUyiN"/>
+<button class="absolute bottom-4 right-4 bg-white shadow-md p-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined text-on-surface">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface">Selvedge Denim Jean</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">$380.00</p>
+</div>
+<!-- Product Card 3 -->
+<div class="flex-shrink-0 w-64 md:w-72 group">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low mb-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Handcrafted black chelsea boots in premium Italian leather, shown against a neutral beige background with soft cinematic lighting. The boots have a polished finish and elegant silhouette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSzzU-w9davjTzRhToP-nUJCuO49LZZpymzyuQ7klZNjEizsVIunXyQ1vEoeMkLVRWwuNaX1s1DP87Mm3vMgcCkv5Wa93pUXkifgk4T9Z7eMBBgsoi2Pg099W96M4Wg8mVfm8-5WtZ3EObrqjj51xn4ORYlqxGAGXqPF4hqixMOAtQ8-oOI_5a8uRHDALVA9pmry0xpOXgvsdeZqkZe6QmGFobiXZBW97fkxV_u6Eb4eKfSXSBMD53"/>
+<button class="absolute bottom-4 right-4 bg-white shadow-md p-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined text-on-surface">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface">Italian Leather Chelsea Boot</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">$520.00</p>
+</div>
+<!-- Product Card 4 -->
+<div class="flex-shrink-0 w-64 md:w-72 group">
+<div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low mb-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist grey silk pocket square with hand-rolled edges, folded neatly on a textured linen surface. The lighting is bright and airy, emphasizing the delicate nature of the silk fabric." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZZ6OoJznBW5a2R-vDH8pvYrK-uGOvUxbDYhRKdXdT8YGy0rVQdWRBH6JcGt8oOcSsrSaT8jjQabgKzsNAUpD4DBI0Dc1-S7zYmCJ8ENTH_0ixjMtxzCLJVNLN10InYYQp41AJrPUpQj1NYgTdneQR_fRip9ZyW-DBCu0Do1srnqR8gGwtuFkElNP55QaBtLkb5pmslJiwRphKTOB2i3oMw-RvaydOVd9WN5z7EJkXTlGu1haxGjoW"/>
+<button class="absolute bottom-4 right-4 bg-white shadow-md p-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+<span class="material-symbols-outlined text-on-surface">add_shopping_cart</span>
+</button>
+</div>
+<h3 class="text-label-md font-label-md text-on-surface">Hand-Rolled Silk Square</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">$85.00</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant w-full">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-gutter py-xl max-w-container-max mx-auto">
+<div class="flex flex-col gap-md">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">LuxeCommerce</span>
+<p class="text-body-md font-body-md text-on-surface-variant">Exceptional design, premium quality, and sustainable luxury delivered to your door.</p>
+<div class="flex gap-md">
+<a class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+<a class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">photo_camera</span></a>
+<a class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">movie</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-md">
+<h4 class="font-bold text-on-surface">Customer Service</h4>
+<div class="flex flex-col gap-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">Shipping &amp; Returns</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">Track Order</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">FAQs</a>
+</div>
+</div>
+<div class="flex flex-col gap-md">
+<h4 class="font-bold text-on-surface">Company</h4>
+<div class="flex flex-col gap-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">Sustainability</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1" href="#">Press</a>
+</div>
+</div>
+<div class="flex flex-col gap-md">
+<h4 class="font-bold text-on-surface">Newsletter</h4>
+<p class="text-label-md font-label-md text-on-surface-variant">Sign up to receive updates on new collections and exclusive offers.</p>
+<div class="flex flex-col gap-sm">
+<input class="bg-surface border border-outline-variant rounded-lg px-4 py-2 focus:ring-2 focus:ring-primary outline-none transition-all" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-white py-2 rounded-lg hover:opacity-90 transition-all font-semibold">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter py-md border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-md">
+<span class="text-label-md font-label-md text-on-surface-variant">© 2024 LuxeCommerce. All rights reserved.</span>
+<div class="flex gap-md">
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        function switchTab(event, tabId) {
+            // Hide all contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+                content.classList.remove('block');
+            });
+            
+            // Remove active classes from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('text-primary', 'border-primary', 'border-b-2');
+                btn.classList.add('text-outline');
+            });
+
+            // Show selected content
+            const activeContent = document.getElementById(tabId);
+            activeContent.classList.remove('hidden');
+            activeContent.classList.add('block');
+
+            // Style active button
+            event.currentTarget.classList.add('text-primary', 'border-primary', 'border-b-2');
+            event.currentTarget.classList.remove('text-outline');
+
+            // Trigger animation for reviews if applicable
+            if (tabId === 'reviews') {
+                document.querySelectorAll('.animate-bar').forEach(bar => {
+                    const width = bar.style.width;
+                    bar.style.width = '0';
+                    setTimeout(() => {
+                        bar.style.width = width;
+                    }, 50);
+                });
+            }
+        }
+
+        // Thumbnail Click Logic
+        document.querySelectorAll('.flex-shrink-0.w-20.h-24').forEach(thumb => {
+            thumb.addEventListener('click', function() {
+                // Remove border from all
+                document.querySelectorAll('.flex-shrink-0.w-20.h-24').forEach(t => t.classList.remove('border-primary', 'border-2'));
+                document.querySelectorAll('.flex-shrink-0.w-20.h-24').forEach(t => t.classList.add('border-outline-variant', 'border'));
+                
+                // Add border to active
+                this.classList.remove('border-outline-variant', 'border');
+                this.classList.add('border-primary', 'border-2');
+                
+                // In a real app, update the main image src here
+            });
+        });
+    </script>
+</body></html>

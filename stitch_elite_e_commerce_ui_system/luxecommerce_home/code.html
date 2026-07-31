@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LuxeCommerce | Defined Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#dbe1ff",
+                        "on-surface-variant": "#434655",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "tertiary": "#006242",
+                        "on-secondary-container": "#5c647a",
+                        "secondary-fixed": "#dae2fd",
+                        "surface-container-high": "#e2e8f8",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#2a313d",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-background": "#151c27",
+                        "on-primary-container": "#eeefff",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "surface-container-highest": "#dce2f3",
+                        "outline-variant": "#c3c6d7",
+                        "inverse-primary": "#b4c5ff",
+                        "outline": "#737686",
+                        "on-tertiary-container": "#bdffdb",
+                        "primary": "#004ac6",
+                        "on-error-container": "#93000a",
+                        "background": "#f9f9ff",
+                        "surface-tint": "#0053db",
+                        "on-secondary-fixed": "#131b2e",
+                        "tertiary-container": "#007d55",
+                        "surface-bright": "#f9f9ff",
+                        "primary-container": "#2563eb",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-variant": "#dce2f3",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-primary-fixed": "#00174b",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#e7eefe",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#151c27",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#565e74",
+                        "tertiary-fixed": "#6ffbbe",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#002113",
+                        "secondary-container": "#dae2fd",
+                        "surface": "#f9f9ff",
+                        "surface-dim": "#d3daea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "sm": "12px",
+                        "lg": "40px",
+                        "xl": "64px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .product-card:hover .cart-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 dark:bg-surface-container-high/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm h-20">
+<div class="flex items-center justify-between px-gutter max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-md">
+<span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface dark:text-on-surface-variant">LuxeCommerce</span>
+</div>
+<div class="hidden md:flex items-center gap-md">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed font-semibold border-b-2 border-primary pb-1" href="#">New Arrivals</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-primary transition-colors" href="#">Designers</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-primary transition-colors" href="#">Clothing</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline hover:text-primary transition-colors" href="#">Sale</a>
+</div>
+<div class="flex items-center gap-base">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-all duration-300 active:scale-95 relative">
+<span class="material-symbols-outlined text-on-surface-variant">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Banner -->
+<section class="relative h-[85vh] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A high-end lifestyle photography shot of a minimalist luxury living room with floor-to-ceiling windows. The scene is bathed in soft, natural morning light, highlighting premium textures of linen and polished marble. A model dressed in elegant, neutral-toned cashmere lounge wear gazes thoughtfully out the window. The overall aesthetic is serene, bright, and deeply sophisticated, emphasizing a quiet luxury lifestyle." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCnULE0EQYSpDufQYqptdm65UK9vWIazUZACK5AV8oBCAEX4_u628Kk3Dvj-yMQJyKAgQ1PxS3992PdJWRulAUQsDR2wOBNKjQ5WZGEyQ52nVr7MQO5bgh296JcXCcDv1mmWbdtozivIKN14kdT00wY7S2CkoaNQz9RcbuZzRmpzhquGnT1WjszWHZNbqfTQzmTz-B1KAqDKFPJpH2lHx9kNwHpbNVbN1I0082AwBe2rEY9xwu9jgDn')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-gutter max-w-container-max mx-auto w-full">
+<div class="max-w-2xl space-y-md animate-fade-in">
+<span class="inline-block px-4 py-1.5 bg-primary/10 text-primary font-label-md text-label-md rounded-full uppercase tracking-widest">Spring Collection 2024</span>
+<h1 class="font-display text-display leading-tight text-on-surface">The Art of <br/><span class="italic font-light">Understated</span> Luxury</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Discover a curated selection of timeless essentials designed for the modern connoisseur. Quality that speaks for itself.</p>
+<div class="pt-base">
+<button class="h-12 px-8 bg-primary text-on-primary font-label-md text-label-md rounded-xl hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95">
+                            Shop the Collection
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Categories (Bento Grid) -->
+<section class="py-xl px-gutter max-w-container-max mx-auto">
+<div class="flex items-end justify-between mb-lg">
+<div class="space-y-xs">
+<h2 class="font-headline-lg text-headline-lg">Curated Categories</h2>
+<p class="text-on-surface-variant">Explore our world of refined aesthetics</p>
+</div>
+<a class="text-primary font-label-md hover:underline underline-offset-4" href="#">Browse all</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md h-[700px] md:h-[600px]">
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A cinematic close-up of premium tailored apparel. A stack of high-quality silk and wool garments in shades of charcoal, sand, and cream are arranged artistically. The lighting is soft and directional, accentuating the weave and texture of the fabrics. The background is a clean, minimalist studio setting with a cool blue and slate color palette, evoking a sense of modern fashion excellence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7u0ZN5JIQhGfVMS54o4xf18ba4NIbwnuVRcMtAqYEs4KVXh6hcw1YP83xEFzjSaIkbJpeAnTWpPaxlEb0QeZo7-i_4k2SvRGVPOnTWa0sz5doO4g81jfsUlmaVioQKCqM8pnWSwoVR5M7VWTXi4KPUr-pzWDJSO6K1fm4oIKrMLBkeu88-HeFO3zGxkxDjYYJXc6_dsuZAQMk9RiiAVioGs2Puuf4SEmzv4nlU8_P2oRplS8mgcT1')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-white">
+<h3 class="font-headline-md text-headline-md mb-xs">Apparel</h3>
+<p class="text-white/80 font-body-md">Refined silhouettes and premium textiles.</p>
+<button class="mt-base px-6 py-2 border border-white/30 backdrop-blur-md rounded-lg hover:bg-white hover:text-primary transition-all">Explore</button>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-md">
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A collection of luxury accessories including a gold mechanical watch, a leather wallet, and minimal eyewear resting on a dark velvet surface. The lighting is dramatic and precise, creating sharp highlights and deep shadows. The color story is rich with gold accents and deep navy blues, reflecting a prestige and high-status aesthetic suitable for a premium e-commerce brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA40Dkm7XMKmRe399Pq--4K65wyhpKp5u7CMSCnpBUkz_1pj5YYfkfCMbLEF_JBoBMqcqcdu7NI5oG3qz0sJi7uRiQosWseB26ElQMPVfJsq5WPKLhqegKb-7aiLo9xvbPsCbqpWRIL3BH5ocY4NEe_yFERtR5vebFXwocVIPCs5uVrOEjgk8TE_wF4kWVDrMpskSArYxdCl-posNRqZmToe79ZKXDJTrd8IoHsnVeYcGUoaKBu7h0Z')"></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+<h3 class="font-headline-sm text-headline-sm">Accessories</h3>
+<span class="text-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity duration-300">Shop Now</span>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A high-end home decor arrangement featuring a sculptural ceramic vase, a stack of design coffee table books, and a designer candle on a floating walnut shelf. The atmosphere is warm and inviting, with soft amber lighting. The visual style is highly curated and minimalist, using a palette of earthy tones and matte black accents to convey a sense of modern luxury living." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTLTCqNET3JWhVujazDprB0HMBq47at9DkDF4MtSBj6iGV0_A39_ckKZ3L-PKdiwqmvUR-wRS1Tp30lrUxAyRkLJL3ELNAmhuMlvynCDWpVg41wRwoxqCfcwu5IoB6207FAN7tjlt6Zw0m8fWeGTkwaQcfjbKtwVTt8qc5YYHL6jkKMBf6hrojVxUFPqiuG-xWUY3tyr3eGGwpIStPvsj7evXgJ_QI3OElafgwWdUOox926G4-rUpE')"></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+<h3 class="font-headline-sm text-headline-sm">Home</h3>
+<span class="text-sm uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity duration-300">Discover</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Products -->
+<section class="py-xl bg-surface-container-lowest">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-headline-lg text-headline-lg">Trending Now</h2>
+<div class="flex gap-xs">
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Product Card 1 -->
+<div class="product-card group bg-surface p-base rounded-xl shadow-sm border border-transparent hover:border-outline-variant transition-all duration-300">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container mb-base">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A studio product shot of a luxury minimal leather handbag in a muted sage green color. The handbag features subtle gold hardware and a clean architectural shape. It is placed on a reflective white pedestal with professional studio lighting that creates soft, elegant shadows. The style is pristine, high-resolution, and perfectly aligned with a luxury boutique aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEBMRoUeZmR75LPwvh2Z51AlVV15yiHDPkau2l9BF4-JMJIXMJaURvwH5LhqrWyRyJ9i8gHEDTIvKQCORC4pMMocbHAgPc7_i-SzWc5gzQZyRDbih1_UcBETZQwKFdH76ioktTmYbzNxntKMrWhUYJP8DLjxPzdyBK1JG699uw4hIGB7FJgWw0s943lxzM6uqz-yWVhfyzVBAn9aakHeYC00HBFYFpHHvPsphIkbkWNEVEZ41slpBj')"></div>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-md rounded-full shadow-sm hover:text-error transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+<div class="cart-overlay absolute inset-x-0 bottom-0 p-base opacity-0 translate-y-4 transition-all duration-300">
+<button class="w-full h-10 bg-primary text-on-primary rounded-lg font-label-md hover:bg-primary-container transition-colors shadow-lg">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="space-y-xs">
+<span class="text-on-surface-variant text-label-sm font-label-sm uppercase tracking-tighter">Handbags</span>
+<h3 class="font-headline-sm text-sm text-on-surface line-clamp-1">Elysian Leather Satchel</h3>
+<p class="font-headline-sm text-primary">$495.00</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="product-card group bg-surface p-base rounded-xl shadow-sm border border-transparent hover:border-outline-variant transition-all duration-300">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container mb-base">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A detail shot of a high-end titanium wristwatch with a sunburst blue dial. The watch is presented on a piece of rugged gray granite, emphasizing durability and luxury. The lighting captures the intricate polishing of the metal links and the crystal clarity of the sapphire glass. The visual tone is masculine, precise, and tech-forward, with deep shadows and cool blue highlights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmbyaviZoQYxk4WcVn3YlBAYw73qi6VXpBPupibC4WnZolFIOCX4L0eKBmWwj5EJGpdC3my6rQ2pRLPu52RNRYxBeVKWvblYlQuCP_5g4pID6VyOhKN2L2zLUH2ebSMtPbCegohSZX4SmcXj0lY6L1yQvQZxgD4x00gIEQAWt8VWsRsPLAsNEmoY3DONXO5wzgreLNvb0A7KTHbHIpdck791DW2enL6FNGwTuNLlM2JdcrN7dWoOM8')"></div>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-md rounded-full shadow-sm hover:text-error transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+<div class="cart-overlay absolute inset-x-0 bottom-0 p-base opacity-0 translate-y-4 transition-all duration-300">
+<button class="w-full h-10 bg-primary text-on-primary rounded-lg font-label-md hover:bg-primary-container transition-colors shadow-lg">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="space-y-xs">
+<span class="text-on-surface-variant text-label-sm font-label-sm uppercase tracking-tighter">Watches</span>
+<h3 class="font-headline-sm text-sm text-on-surface line-clamp-1">Chronos Heritage III</h3>
+<p class="font-headline-sm text-primary">$2,850.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="product-card group bg-surface p-base rounded-xl shadow-sm border border-transparent hover:border-outline-variant transition-all duration-300">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container mb-base">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="An artistic flat lay of a luxury fragrance bottle made of heavy, faceted glass with a dark liquid inside. The bottle is surrounded by raw sandalwood pieces and a few jasmine petals on a dark slate background. The lighting is moody and atmospheric, focusing on the golden highlights of the perfume. The overall style is mysterious, sophisticated, and evocative of a premium olfactory experience." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAdCAGbSBHNtjbKH8iEDdyUDvZvfLCcXjvj3dO72viPzYjuiciwE8ureBL_-hi5Ej-rbYmiZNx3O7OLxQWznxmNhnWMKE-p1qLHU5HwFOebVVun5IOarI893R68YBTNiIZvj08mPl7eAHOLXnR7zGev9D0XgEbntecd26vHv65XfamqbyjE-Kwu-RhWpsxpyLqz_WaXLNpm0gbnQeUV8ExS8zvRNrlPcnhKUTxaYSpfMBK5tcdkUmrn')"></div>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-md rounded-full shadow-sm hover:text-error transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+<div class="cart-overlay absolute inset-x-0 bottom-0 p-base opacity-0 translate-y-4 transition-all duration-300">
+<button class="w-full h-10 bg-primary text-on-primary rounded-lg font-label-md hover:bg-primary-container transition-colors shadow-lg">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="space-y-xs">
+<span class="text-on-surface-variant text-label-sm font-label-sm uppercase tracking-tighter">Fragrance</span>
+<h3 class="font-headline-sm text-sm text-on-surface line-clamp-1">Noir Sandalwood Parfum</h3>
+<p class="font-headline-sm text-primary">$180.00</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="product-card group bg-surface p-base rounded-xl shadow-sm border border-transparent hover:border-outline-variant transition-all duration-300">
+<div class="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container mb-base">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A designer armchair with a minimalist wooden frame and cream boucle upholstery, set against a pristine off-white wall. A soft shadow is cast on the floor. The image is clean, airy, and high-fashion, reflecting the peak of modern interior design. The color palette is composed of warm whites, natural wood tones, and soft grays, creating a tranquil and luxurious aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCO1sPVwLxKevV-zQWWV6z41bAEPQt0gmSo7Obd3u98ogl0Or6ILcM7o6PCwptCHR7ro4H7vOj-J6v65rOieoFC-8qw36d6VFHHDNObfVKj9qozlgjH0PxH29BmpSzNVxmn8W7nYxy0W3338S9lVdaU5mAMtz52i-EYCR8e0F448UsBNE_qR8M2euVnEttL7A0lHVHhWC2Dz8YWIWZstxu_yc3AABybGt2WUpevOMqdEqcmHsgchSDY')"></div>
+<button class="absolute top-3 right-3 w-8 h-8 flex items-center justify-center bg-white/80 backdrop-blur-md rounded-full shadow-sm hover:text-error transition-colors">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+<div class="cart-overlay absolute inset-x-0 bottom-0 p-base opacity-0 translate-y-4 transition-all duration-300">
+<button class="w-full h-10 bg-primary text-on-primary rounded-lg font-label-md hover:bg-primary-container transition-colors shadow-lg">
+                                    Add to Cart
+                                </button>
+</div>
+</div>
+<div class="space-y-xs">
+<span class="text-on-surface-variant text-label-sm font-label-sm uppercase tracking-tighter">Furniture</span>
+<h3 class="font-headline-sm text-sm text-on-surface line-clamp-1">Serene Bouclé Armchair</h3>
+<p class="font-headline-sm text-primary">$1,200.00</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotional Banner -->
+<section class="py-xl">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="relative h-[400px] rounded-xl overflow-hidden bg-on-background flex items-center">
+<div class="absolute right-0 top-0 h-full w-1/2 hidden lg:block">
+<div class="w-full h-full bg-cover bg-center" data-alt="A visually striking abstract image of high-gloss liquid metal ripples in a deep obsidian black color. The surface reflects sharp, futuristic white light, creating a sense of dynamic movement and precision engineering. This high-contrast, sleek visual represents a luxury flash sale event with an aggressive yet sophisticated aesthetic, perfectly complementing a high-end commerce interface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBclPNamJDwhkEAmVI2LocJopT2ohYNN4VMMA1d3ZQD5CTC9ehnicEaWFZvWJDBBT7BdkA5nHuSofSaVHVrhH-lPnFzaDWKCbHZssxjNx-T_2qRGPTAY4GYqJcObM1152DCY1-AC8-zM8HAh9Fa1D1AlBygc9ZqcwrQ009D32qn9YOK8ZLQhmV6h6RWnZkwQtMjlGeXxpfab_3jsElDMM95ngNimecJ4CIQPR_2hjvhnTwZEp0wHkMA')"></div>
+</div>
+<div class="relative z-10 px-lg md:px-xl max-w-xl text-white">
+<span class="text-primary-fixed font-label-md text-label-md uppercase tracking-widest mb-base inline-block">Limited Opportunity</span>
+<h2 class="font-display text-headline-lg md:text-display mb-md">Mid-Season <br/>Privilege Sale</h2>
+<p class="text-outline-variant font-body-md mb-lg">Exclusive access to selected archive pieces with complimentary express shipping worldwide.</p>
+<div class="flex items-center gap-md">
+<button class="h-12 px-10 bg-white text-on-background font-label-md rounded-xl hover:bg-primary-fixed transition-all active:scale-95">
+                                Access Sale
+                            </button>
+<span class="font-label-md text-label-md opacity-70 underline underline-offset-4">Learn More</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="py-xl border-t border-outline-variant/30">
+<div class="px-gutter max-w-container-max mx-auto text-center">
+<div class="max-w-2xl mx-auto space-y-md">
+<span class="material-symbols-outlined text-primary text-4xl">mail</span>
+<h2 class="font-headline-lg text-headline-lg">Join the Inner Circle</h2>
+<p class="text-on-surface-variant">Subscribe to receive exclusive collection previews, editorial content, and member-only events.</p>
+<form class="flex flex-col sm:flex-row gap-base max-w-md mx-auto pt-base" onsubmit="event.preventDefault()">
+<input class="flex-1 h-12 px-md border border-outline rounded-xl bg-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" placeholder="Your email address" type="email"/>
+<button class="h-12 px-8 bg-on-surface text-background font-label-md rounded-xl hover:bg-on-surface-variant transition-all active:scale-95">
+                            Subscribe
+                        </button>
+</form>
+<p class="text-[10px] text-outline font-label-sm uppercase tracking-widest">By subscribing, you agree to our privacy policy.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-dim border-t border-outline-variant w-full">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-gutter py-xl max-w-container-max mx-auto">
+<div class="space-y-md">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">LuxeCommerce</span>
+<p class="text-on-surface-variant text-body-md">Redefining modern luxury through conscious design and impeccable craftsmanship since 2024.</p>
+<div class="flex gap-base">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+</div>
+</div>
+<div class="space-y-base">
+<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Shop</h4>
+<ul class="space-y-xs">
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">New Arrivals</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Best Sellers</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Designers</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Sale</a></li>
+</ul>
+</div>
+<div class="space-y-base">
+<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Company</h4>
+<ul class="space-y-xs">
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Careers</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Press</a></li>
+</ul>
+</div>
+<div class="space-y-base">
+<h4 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Customer Care</h4>
+<ul class="space-y-xs">
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Contact Us</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all hover:translate-x-1 inline-block" href="#">FAQ</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-base px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-base">
+<p class="text-on-surface-variant text-label-sm">© 2024 LuxeCommerce. All rights reserved.</p>
+<div class="flex gap-md text-label-sm text-on-surface-variant">
+<span>English</span>
+<span>USD ($)</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll behavior for the glass navbar
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.replace('bg-surface/70', 'bg-surface/90');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.replace('bg-surface/90', 'bg-surface/70');
+            }
+        });
+
+        // Add to cart micro-interaction
+        document.querySelectorAll('.cart-overlay button').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const originalText = btn.innerText;
+                btn.innerText = 'Added to Cart';
+                btn.classList.replace('bg-primary', 'bg-tertiary');
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-tertiary', 'bg-primary');
+                }, 2000);
+            });
+        });
+    </script>
+</body></html>

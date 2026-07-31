@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Stitch Elite | Premium Storefront</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css"/>
+    <!-- Material icons for static visual elements -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <!-- Brand Logo -->
+            <a href="#" class="logo">Stitch Elite</a>
+            
+            <!-- Links List -->
+            <ul class="nav-links">
+                <li><a href="#" class="active">New Arrivals</a></li>
+                <li><a href="#">Outerwear</a></li>
+                <li><a href="#">Dresses</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Sale</a></li>
+            </ul>
+            
+            <!-- Simple Icons (Cart and Account Mock buttons) -->
+            <div class="nav-actions">
+                <button class="action-btn" title="Search items">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <button class="action-btn" title="View Shopping bag">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content wrapper -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Background Image wrapper -->
+            <div class="hero-bg" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCnULE0EQYSpDufQYqptdm65UK9vWIazUZACK5AV8oBCAEX4_u628Kk3Dvj-yMQJyKAgQ1PxS3992PdJWRulAUQsDR2wOBNKjQ5WZGEyQ52nVr7MQO5bgh296JcXCcDv1mmWbdtozivIKN14kdT00wY7S2CkoaNQz9RcbuZzRmpzhquGnT1WjszWHZNbqfTQzmTz-B1KAqDKFPJpH2lHx9kNwHpbNVbN1I0082AwBe2rEY9xwu9jgDn')"></div>
+            <div class="hero-overlay"></div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <span class="collection-tag">Autumn Collection 2026</span>
+                    <h1 class="hero-title">The Art of <br/><span>Understated</span> Luxury</h1>
+                    <p class="hero-desc">Discover a curated selection of timeless essentials designed for the modern connoisseur. Experience premium details, sustainable fabrics, and quiet luxury.</p>
+                    <div>
+                        <a href="#catalog" class="btn btn-primary">Shop the Collection</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curated Categories (Bento Grid) -->
+        <section class="section-spacing container">
+            <div class="section-header">
+                <h2>Curated Categories</h2>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Large Category card -->
+                <div class="bento-item bento-large">
+                    <div class="bento-img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7u0ZN5JIQhGfVMS54o4xf18ba4NIbwnuVRcMtAqYEs4KVXh6hcw1YP83xEFzjSaIkbJpeAnTWpPaxlEb0QeZo7-i_4k2SvRGVPOnTWa0sz5doO4g81jfsUlmaVioQKCqM8pnWSwoVR5M7VWTXi4KPUr-pzWDJSO6K1fm4oIKrMLBkeu88-HeFO3zGxkxDjYYJXc6_dsuZAQMk9RiiAVioGs2Puuf4SEmzv4nlU8_P2oRplS8mgcT1')"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <h3>Apparel & Outfits</h3>
+                        <p>Impeccable silhouettes and premium wool textiles.</p>
+                        <button class="bento-btn">Explore Outfits</button>
+                    </div>
+                </div>
+                
+                <!-- Small Category card -->
+                <div class="bento-item bento-small">
+                    <div class="bento-img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA40Dkm7XMKmRe399Pq--4K65wyhpKp5u7CMSCnpBUkz_1pj5YYfkfCMbLEF_JBoBMqcqcdu7NI5oG3qz0sJi7uRiQosWseB26ElQMPVfJsq5WPKLhqegKb-7aiLo9xvbPsCbqpWRIL3BH5ocY4NEe_yFERtR5vebFXwocVIPCs5uVrOEjgk8TE_wF4kWVDrMpskSArYxdCl-posNRqZmToe79ZKXDJTrd8IoHsnVeYcGUoaKBu7h0Z')"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <h3>Accessories</h3>
+                        <p>Timeless statements.</p>
+                        <button class="bento-btn">Shop Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid Catalog Section -->
+        <section class="section-spacing container" id="catalog">
+            <div class="section-header">
+                <h2>Trending Collection</h2>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img class="product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6in7J0wWoYgLxtIkwlbzk6n227OQ33NO85DLlKTkhl9E89hcZhb6a19pwuESbvzApmfOf6lBl0RlqOrafFmXP8PtbXiQOTH-LhXXzXV13_8tMXIdw_LocjC0ATeV5A7jwTqJM3M01SFrLB0ehpPrqNdHXfhcLDz2ejkEKXNG_tz1TeUvdDxI4UPyU6475gAM1bGDYKNy82CJ_mUl9t_2PrYusPhhVbQRSeHokNFTFzrlNqj4ihm0Q" alt="Overcoat"/>
+                        <span class="sale-badge">Sale</span>
+                        <div class="product-overlay">
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Outerwear</span>
+                        <h3 class="product-title">Signature Cashmere Overcoat</h3>
+                        <div class="product-price-row">
+                            <span class="price">$1,250.00</span>
+                            <span class="price-old">$1,800.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img class="product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuSF4Ma8U4rm7W7zvYQ77GoXvLF_VptjZjbmjDb-Tgsya-cXDGbLdTO7R4V8N4i6hzw1jzzgXO6k7SU7sIp5yIQlwci65r3gj962Do6j6mgd-_TmNilvzbkbu5D3FjxRcKrGGyGGLJAe_XgyYoW67OVlMN0q36ARbf51JiE8fyzrkd6u9Jts-u-GxKLIJOUFolTT5v99ZFdoRONGyOwpgmPqjYturVtxpPbTwAoXnlbNLKLNLR2r95" alt="Dress"/>
+                        <div class="product-overlay">
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Dresses</span>
+                        <h3 class="product-title">Pleated Silk Midi Dress</h3>
+                        <div class="product-price-row">
+                            <span class="price">$540.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img class="product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe9VlnaIOaPTrCqdBjduD6vPtfLJjecmt3iPWxCRyDdlXodX9vtoPZlMwZcdu5w62prmXQFC9dDUjghw7aXbTADR7GUj6MmtWs8-ITuvv3Igd5PEyOdaVA5YKeH-FaHtY2W1wTdfcgRPXYRIERNkB4WsxnEzB8u-VgU6MFb9K1KDciJwrdj_GN7HdEncAOHYNfG26a0Ip5-5JYsmmhLmgSaDRGeRYJA8L1UC8tQk1N3YxJSmNsUmH2" alt="Tote Bag"/>
+                        <span class="sale-badge">Sale</span>
+                        <div class="product-overlay">
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Accessories</span>
+                        <h3 class="product-title">Structured Leather Tote</h3>
+                        <div class="product-price-row">
+                            <span class="price">$315.00</span>
+                            <span class="price-old">$395.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img class="product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqqA6ZI8by98ZWfu3xGjXnzhQYGrnnp_5kIIm5EcZDjcQjYA29LKW4X2gj0wcT7_VKNfaN-FVeR-s82GiAihcPjo1H4pDDJ-h7O4K5vvgA-bjCeYfeCMqRmPFjdmrX0LQRQXWIs1HGNCdpS0Kyg7qD-P1KPcrBEuDj1z9-lqeRu20Pysz3e3yLRoiCZQkob8apWo9TJKVkc2nPOxV3-_G2U1mjtufN2LGEi64R_lpjzrRO6zZqoCX4" alt="Sweater"/>
+                        <div class="product-overlay">
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Knitwear</span>
+                        <h3 class="product-title">Merino Cable Knit Sweater</h3>
+                        <div class="product-price-row">
+                            <span class="price">$225.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privilege Promotional Banner -->
+        <section class="section-spacing container">
+            <div class="promo-banner">
+                <div class="promo-banner-content">
+                    <span class="collection-tag" style="background: rgba(255,255,255,0.15); color: #ffffff;">Limited Opportunity</span>
+                    <h2>Mid-Season <br/>Privilege Sale</h2>
+                    <p>Exclusive access to selected archive pieces with complimentary express shipping worldwide. Elevate your wardrobe today.</p>
+                    <div>
+                        <a href="#" class="btn btn-white">Access Sale</a>
+                    </div>
+                </div>
+                <!-- Promotional image banner -->
+                <div class="promo-banner-img" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBclPNamJDwhkEAmVI2LocJopT2ohYNN4VMMA1d3ZQD5CTC9ehnicEaWFZvWJDBBT7BdkA5nHuSofSaVHVrhH-lPnFzaDWKCbHZssxjNx-T_2qRGPTAY4GYqJcObM1152DCY1-AC8-zM8HAh9Fa1D1AlBygc9ZqcwrQ009D32qn9YOK8ZLQhmV6h6RWnZkwQtMjlGeXxpfab_3jsElDMM95ngNimecJ4CIQPR_2hjvhnTwZEp0wHkMA')"></div>
+            </div>
+        </section>
+
+        <!-- Newsletter box -->
+        <section class="section-spacing newsletter">
+            <div class="container newsletter-box">
+                <h2>Join the Inner Circle</h2>
+                <p>Subscribe to receive exclusive collection previews, editorial content, and member-only events straight to your inbox.</p>
+                <form class="newsletter-form" action="#">
+                    <input class="input-field" placeholder="Your email address" type="email" required/>
+                    <button class="btn btn-dark" type="submit">Subscribe</button>
+                </form>
+                <p style="font-size: 10px; color: var(--outline-variant); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 8px;">By subscribing, you agree to our privacy policy.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-columns">
+            <div class="footer-col">
+                <span class="footer-logo">Stitch Elite</span>
+                <p class="footer-desc">Redefining modern luxury through conscious design and impeccable craftsmanship since 2024.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Collections</h4>
+                <ul class="footer-links">
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Outerwear</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Sale Drop</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ Guide</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-wrapper">
+                <p>© 2026 Stitch Elite. All rights reserved.</p>
+                <div style="display: flex; gap: 16px;">
+                    <span>English (US)</span>
+                    <span>USD ($)</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
